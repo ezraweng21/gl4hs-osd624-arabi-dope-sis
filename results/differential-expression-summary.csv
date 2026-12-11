@@ -1,0 +1,8 @@
+comparison,tested_genes,FDR_lt_0.05,FDR_lt_0.05_and_abs_log2FC_gt_1,FDR_lt_0.05_and_abs_log2FC_gt_2,up_FDR_0.05_LFC_1,down_FDR_0.05_LFC_1
+global,13784,194,108,34,65,43
+roots_p1,12855,672,589,297,320,269
+roots_p2,12455,664,544,135,283,261
+roots_p3,12728,500,495,170,284,211
+leaves_p1,12249,245,212,76,126,86
+leaves_p2,12083,1455,805,189,555,250
+leaves_p3,11962,241,234,98,100,134

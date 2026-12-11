@@ -1,0 +1,8 @@
+/.venv/
+/.jupyter/
+/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+/data/OSD-624_counts.csv
+/data/metadata/
+/outputs/

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the team and the associated ASGSR 2026 poster when referring to this project."
+title: "Divergent Regulation of Heat Shock Factors and Small Heat Shock Proteins in Arabidopsis thaliana During Suborbital Spaceflight"
+authors:
+  - family-names: Xu
+    given-names: Chloe
+  - family-names: Mukkapati
+    given-names: Agasya
+  - family-names: Yu
+    given-names: Huanran
+  - family-names: Weng
+    given-names: Ezra
+repository-code: "https://github.com/ezraweng21/gl4hs-osd624-arabi-dope-sis"
